@@ -12,6 +12,7 @@ import {
   LogOut,
   Home,
   X,
+  Calculator,
 } from "lucide-react";
 
 const menuItems = [
@@ -35,6 +36,11 @@ const menuItems = [
     href: "/admin/orders",
     icon: ShoppingBag,
   },
+  {
+  label: "Business হিসাব",
+  href: "/admin/business",
+  icon: Calculator,
+},
   {
     label: "Analytics",
     href: "/admin/analytics",
